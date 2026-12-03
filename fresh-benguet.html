@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fresh Benguet</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="top">
+    <div class="logo"><!-- <img src="logo.png" alt="Fresh Benguet logo"> -->LOGO</div>
+    <div class="brand">FRESH<br>BENGUET</div>
+    <form class="search" onsubmit="return false"><input type="search" placeholder="Search" aria-label="Search"><button aria-label="Search">&#128269;</button></form>
+  </div>
+  <nav id="nav">
+    <a href="#home" class="active">Home</a>
+    <a href="#season">Season</a>
+    <a href="#farmers">Farmers</a>
+    <a href="#crops">Crops</a>
+    <a href="#recipes">Recipes</a>
+    <a href="#guide">Guide</a>
+    <a href="#faq">FAQ</a>
+    <a href="#about">About</a>
+  </nav>
+</header>
+
+<main id="home">
+  <div class="hero" id="hero">
+    <div>
+      <h1>BUY LOCAL, SUPPORT BENGUET FARMERS</h1>
+      <p>Fresh produce, stronger community</p>
+      <a class="btn" href="#season">EXPLORE NOW &rarr;</a>
+    </div>
+  </div>
+
+  <div class="quick">
+    <a href="#season"><span>&#127806;</span>In Season Crops</a>
+    <a href="#farmers"><span>&#127978;</span>Find Farmers</a>
+    <a href="#farmers"><span>&#128205;</span>Find Markets</a>
+  </div>
+
+  <section id="featured">
+    <div class="wrap">
+      <div class="head-row"><h3>Featured Produce</h3><a href="#crops">See More &rarr;</a></div>
+      <div class="grid4">
+        <div class="ph" tabindex="0"><!-- <img src="strawberry.jpg" alt="Strawberry"> --><span class="info">Sweet, juicy berries from the cool highlands. Keep refrigerated and unwashed.</span><span class="tag">STRAWBERRY</span></div>
+        <div class="ph" tabindex="0"><!-- <img src="cabbage.jpg" alt="Cabbage"> --><span class="info">Crisp, fresh heads grown in cool mountain air. Great for stir-fries and salads.</span><span class="tag">CABBAGE</span></div>
+        <div class="ph" tabindex="0"><!-- <img src="potatoes.jpg" alt="Potatoes"> --><span class="info">Firm, earthy potatoes for boiling, frying or stews.</span><span class="tag">POTATOES</span></div>
+        <div class="ph" tabindex="0"><!-- <img src="coffee.jpg" alt="Coffee"> --><span class="info">Highland-grown beans with a rich, smooth flavor.</span><span class="tag">COFFEE</span></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<section id="season">
+  <div class="wrap">
+    <h2>What's In Season?</h2>
+    <p class="sub">Check our seasonal calendar to know what's fresh in Benguet!</p>
+    <div class="season-grid">
+      <div class="table">
+        <div class="th"></div>
+        <div class="row" tabindex="0" data-name="Cabbage" data-info="Crisp, dense heads grown in Benguet's cool climate. Look for firm, heavy heads with bright leaves." data-img="">CABBAGE <span class="pill">PEAK SEASON</span></div>
+        <div class="row" tabindex="0" data-name="Strawberries" data-info="La Trinidad's signature fruit. Buy bright red berries and keep them refrigerated and unwashed." data-img="">STRAWBERRIES <span class="pill">PEAK SEASON</span></div>
+        <div class="row" tabindex="0" data-name="Potatoes" data-info="Firm, earthy potatoes that keep well. Store them in a cool, dark place." data-img="">POTATOES <span class="pill">PEAK SEASON</span></div>
+        <div class="row" tabindex="0" data-name="Carrots" data-info="Sweet, crunchy carrots from the highlands. Choose firm, smooth roots." data-img="">CARROTS <span class="pill">PEAK SEASON</span></div>
+      </div>
+      <div class="ph" id="season-view">
+        <!-- Put image paths in each row's data-img="" above (e.g. data-img="cabbage.jpg") -->
+        <img id="season-img" alt="" hidden>
+        <div class="season-text">
+          <h3 id="season-name">What's fresh?</h3>
+          <p id="season-info">Hover over a fruit or vegetable to see its picture and details.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="tips-wrap" id="guide">
+  <div class="tips">
+    <div>
+      <h3>STORAGE TIPS</h3>
+      <p>Keep strawberries refrigerated and unwashed</p>
+    </div>
+    <a class="btn2" href="#about">ABOUT MORE</a>
+  </div>
+</div>
+
+<section id="farmers">
+  <div class="wrap">
+    <h2>Find Farmers and Markets</h2>
+    <p class="sub">Locate local farmers, stalls, and markets near you</p>
+    <div class="farm-grid">
+      <div class="ph"><!-- <img src="map.jpg" alt="Map of Benguet markets"> or paste a Google Maps <iframe> here --></div>
+      <div class="list">
+        <a href="#farmers">La Trinidad<br>6:00 to 8:00</a>
+        <a href="#farmers">La Trinidad<br>6:00 to 8:00</a>
+        <a href="#farmers">La Trinidad<br>6:00 to 8:00</a>
+        <a href="#farmers">Baguio<br>6:00 to 8:00</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="crops">
+  <div class="wrap">
+    <h2>CROPS</h2>
+    <p class="sub">Discover what makes Benguet produce special</p>
+    <div class="grid4 olive">
+      <div class="ph"><!-- <img src="strawberry.jpg" alt=""> --><span class="tag">STRAWBERRY</span></div>
+      <div class="ph"><!-- <img src="carrots.jpg" alt=""> --><span class="tag">CARROTS</span></div>
+      <div class="ph"><!-- <img src="cabbage.jpg" alt=""> --><span class="tag">CABBAGE</span></div>
+      <div class="ph"><!-- <img src="potatoes.jpg" alt=""> --><span class="tag">POTATOES</span></div>
+    </div>
+    <div class="grid4 olive">
+      <div class="ph"><!-- <img src="coffee.jpg" alt=""> --><span class="tag">COFFEE</span></div>
+      <div class="ph"><!-- <img src="leafy-greens.jpg" alt=""> --><span class="tag">LEAFY GREENS</span></div>
+      <div class="ph"><!-- <img src="broccoli.jpg" alt=""> --><span class="tag">BROCCOLI</span></div>
+      <div class="ph"><!-- <img src="cauliflower.jpg" alt=""> --><span class="tag">CAULIFLOWER</span></div>
+    </div>
+  </div>
+</section>
+
+<div id="about" style="padding-bottom:20px">
+  <div class="why">
+    <div>
+      <h3>Why Benguet Produce?</h3>
+      <p>Rich soil, cool climate, and sustainable farming produce high-quality harvests.</p>
+    </div>
+    <a class="btn2" href="#faq">LEARN MORE</a>
+  </div>
+</div>
+
+<section id="recipes">
+  <div class="wrap">
+    <h2>LOCAL RECIPES</h2>
+    <p class="sub">Cook delicious meals with fresh Benguet ingredients!</p>
+    <div class="rec olive">
+      <div class="ph"><!-- <img src="pinakbet.jpg" alt="Pinakbet"> --><span>PINAKBET</span><a href="#recipes">LEARN MORE</a></div>
+      <div class="ph"><!-- <img src="strawberry-salad.jpg" alt="Strawberry salad"> --><span>STRAWBERRY SALAD</span><a href="#recipes">LEARN MORE</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <h2>FAQ</h2>
+    <p class="sub">Quick answers about buying local</p>
+    <details><summary>Where can I buy Benguet produce?</summary><p>Visit the markets listed under Find Farmers and Markets.</p></details>
+    <details><summary>When is the best time to buy?</summary><p>Check the seasonal calendar for crops in peak season.</p></details>
+    <details><summary>How should I store my produce?</summary><p>See the storage tips in the Guide section.</p></details>
+  </div>
+</section>
+
+<footer>&copy; Fresh Benguet &mdash; Buy local, support Benguet farmers.</footer>
+
+<script>
+// Highlight the nav link of the section currently on screen
+const links=[...document.querySelectorAll('#nav a')];
+const targets=links.map(a=>document.querySelector(a.getAttribute('href')));
+addEventListener('scroll',()=>{
+  const y=scrollY+130;
+  let i=0;
+  targets.forEach((t,n)=>{if(t&&t.offsetTop<=y)i=n});
+  links.forEach((a,n)=>a.classList.toggle('active',n===i));
+});
+
+// Season rows: show image + info in the panel on hover (or tap/focus)
+const view=document.getElementById('season-view');
+function showCrop(row){
+  document.getElementById('season-name').textContent=row.dataset.name;
+  document.getElementById('season-info').textContent=row.dataset.info;
+  const img=document.getElementById('season-img');
+  if(row.dataset.img){img.src=row.dataset.img;img.alt=row.dataset.name;img.hidden=false}else{img.hidden=true}
+}
+document.querySelectorAll('.table .row').forEach(r=>{
+  r.addEventListener('mouseenter',()=>showCrop(r));
+  r.addEventListener('focus',()=>showCrop(r));
+  r.addEventListener('click',()=>showCrop(r));
+});
+</script>
+</body>
+</html>
